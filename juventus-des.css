@@ -20,10 +20,8 @@
 }
 
 body {
-    background-image: url("https://img1.wallspic.com/crops/0/1/5/4/4/144510/144510-football-monochrome-black-sports-logo-3840x2400.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/020/753/931/small/wood-texture-black-for-background-or-cover-free-photo.jpg");
+    
 }
 
 a {
@@ -58,7 +56,7 @@ h2 {
     padding: 2px;
     background-color: rgba(200, 200, 200, 0.8);
     font-weight: bold;
-    border: rgba(0, 0, 0, 0.829) 8px solid;
+    border: rgba(255, 255, 255, 0.829) 8px solid;
    
   
  }
@@ -73,7 +71,7 @@ h2 {
     padding: 2px;
     background-color: rgba(12, 4, 4, 0.137);
     font-weight: bold;
-    border: rgba(0, 0, 0, 0.829) 8px solid;
+    border: rgba(0, 0, 0, 0.829) 4px solid;
  }
  .kits {
     display: flex;
@@ -99,4 +97,18 @@ h2 {
     height: 400px;
     object-fit: contain;
     border: 8px solid rgba(232, 234, 236, 0.9);
+}
+.logo2{
+    float: right;
+    width: 200px;
+    height: 350px;
+    margin-right: 40px;
+    margin-top: 120px;
+}
+.mez{
+    float: left;
+    width: 320px;
+    height: 330px;
+    margin-right: 40px;
+    margin-top: 120px;
 }
