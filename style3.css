@@ -23,7 +23,9 @@ tbody, th{
 
 }
 body {
-    background-image: url("https://assets.goal.com/images/v3/bltf7a93d11f8a7345f/Dream_Teams_Juventus.jpg");
+    background-image: url("juve3.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
   
    
     
