@@ -1,5 +1,6 @@
 body {
-    background-image: url("https://images.unsplash.com/photo-1776278515592-08b921859c20?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-image: url("https://img.magnific.com/premium-photo/stars-night-sky-image-stars-background-texture_120587-10226.jpg?semt=ais_hybrid&w=740&q=80");
+    
 }
 .kepek {
     display: flex;
@@ -25,3 +26,24 @@ li span {
 a {
     color: gold;
 }
+div img {
+    border: 4px solid rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.4);
+    margin-left: 5px;
+    max-width: 400px;
+    padding: 10px;
+  
+}
+li span {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin: 30px;
+    background-color: black;
+}
+br {
+    float:right;
+}
+
+    

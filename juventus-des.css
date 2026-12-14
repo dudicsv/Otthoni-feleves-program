@@ -20,7 +20,7 @@
 }
 
 body {
-    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/020/753/931/small/wood-texture-black-for-background-or-cover-free-photo.jpg");
+    background-image: url("https://img.magnific.com/premium-photo/black-texture-wall-background_263512-6826.jpg?semt=ais_hybrid&w=740&q=80");
     
 }
 
@@ -54,9 +54,11 @@ h2 {
     margin-right: auto;
     margin-bottom: 180px;
     padding: 2px;
-    background-color: rgba(200, 200, 200, 0.8);
+    background-color: rgba(200, 200, 200, 0.6);
     font-weight: bold;
     border: rgba(255, 255, 255, 0.829) 8px solid;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px 20px rgba(0, 0, 0, 0.8);
    
   
  }
@@ -72,6 +74,8 @@ h2 {
     background-color: rgba(12, 4, 4, 0.137);
     font-weight: bold;
     border: rgba(0, 0, 0, 0.829) 4px solid;
+     box-shadow: 0 4px 20px 5px rgba(0, 0, 0, 0.8);
+    
  }
  .kits {
     display: flex;
@@ -97,6 +101,7 @@ h2 {
     height: 400px;
     object-fit: contain;
     border: 8px solid rgba(232, 234, 236, 0.9);
+    box-shadow: 0 4px 20px 6px rgba(0, 0, 0, 0.8);
 }
 .logo2{
     float: right;
